@@ -4,24 +4,56 @@
 > - 各程序详情：`all\` 目录下的单页 md（front matter 含元数据）
 > - 附属文件：`fu\` 目录（对应详情页内附有存放位置链接）
 
+
+
+> 本文将对该内容表进行个人性的排序及修正
+>
+> 目前以新装机安装系统后安装必要和使用中要安装的软件和设置进行排序（以后可能会修改）
+
+
+
+
+
+以下为整理后内容
+
+---
+
+
+
+
+
+
+
+
+
+
+
+---
+
+以上为整理后内容
+
+
+
+
+
 ## 办公与生产力软件（29）
 
 - [7-Zip](all/7-Zip.md)
 - [btsou](all/btsou.md)
-- [Duplicates Cleaner](all/Duplicates%20Cleaner.md)
-- [EcoPaste](all/EcoPaste.md)
+- [Duplicates Cleaner](all/Duplicates%20Cleaner.md)文件去重
+- [EcoPaste](all/EcoPaste.md)跨平台的剪贴板管理工具
 - [epubbuilder](all/epubbuilder.md)
 - [Everything](all/Everything.md)
 - [Internet Download Manager](all/Internet%20Download%20Manager.md)
-- [linkandroid](all/linkandroid.md)
-- [LocalSend](all/LocalSend.md)
-- [MarkText](all/MarkText.md)
+- [linkandroid](all/linkandroid.md)链接多个安卓、录屏等
+- [LocalSend](all/LocalSend.md)文件传输
+- [MarkText](all/MarkText.md)替代Typora
 - [Matlab](all/Matlab.md)
 - [Microsoft Office](all/Microsoft%20Office.md)
 - [Microsoft To Do](all/Microsoft%20To%20Do.md)
 - [MixTeX](all/MixTeX.md)
 - [Moeli 阅读](all/Moeli%20%E9%98%85%E8%AF%BB.md)
-- [PDFgear](all/PDFgear.md)
+- [PDFgear](all/PDFgear.md)免费的PDF软件
 - [qBittorrent](all/qBittorrent.md)
 - [quicklook](all/quicklook.md)
 - [Sigil](all/Sigil.md)
@@ -38,32 +70,32 @@
 
 ## 安全与系统工具（29）
 
-- [AII in one Runtimes](all/AII%20in%20one%20Runtimes.md)
-- [ContextMenuManager](all/ContextMenuManager.md)
+- [AII in one Runtimes](all/AII%20in%20one%20Runtimes.md)系统运行环境
+- [ContextMenuManager](all/ContextMenuManager.md)邮件管理
 - [Dism++](all/Dism%2B%2B.md)
-- [Encrypto](all/Encrypto.md)
-- [FonePaw Data Recovery](all/FonePaw%20Data%20Recovery.md)
+- [Encrypto](all/Encrypto.md)文件加密
+- [FonePaw Data Recovery](all/FonePaw%20Data%20Recovery.md)文件恢复
 - [geek](all/geek.md)
-- [HiBit Uninstaller](all/HiBit%20Uninstaller.md)
-- [HotSwap!](all/HotSwap%21.md)
-- [ImTip](all/ImTip.md)
-- [IObit Unlocker](all/IObit%20Unlocker.md)
-- [keyStats](all/keyStats.md)
-- [keyviz](all/keyviz.md)
+- [HiBit Uninstaller](all/HiBit%20Uninstaller.md)HiBit Uninstaller 是卸载 Windows 软件的完美解决方案，允许您使用其简单且用户友好的界面快速、完整地卸载程序。
+- [HotSwap!](all/HotSwap%21.md)解决不能弹出USB大容量存储设备问题
+- [ImTip](all/ImTip.md)输入时提示状态
+- [IObit Unlocker](all/IObit%20Unlocker.md)永远不必担心 PC 上的“无法删除文件”
+- [keyStats](all/keyStats.md)统计键盘、鼠标点击次数
+- [keyviz](all/keyviz.md)按键可视化
 - [Locale.Emulator](all/Locale.Emulator.md)
 - [NotMyFault](all/NotMyFault.md)
-- [NTLite](all/NTLite.md)
+- [NTLite](all/NTLite.md)简化系统组件，用于更新和编辑 Windows 映像和部署的本地控件
 - [PowerToys](all/PowerToys.md)
-- [RocketDock](all/RocketDock.md)
+- [RocketDock](all/RocketDock.md)仿mac的dock栏
 - [SAO Utils](all/SAO%20Utils.md)
-- [TrafficMonitor](all/TrafficMonitor.md)
-- [Translucent tb](all/Translucent%20tb.md)
-- [trid](all/trid.md)
+- [TrafficMonitor](all/TrafficMonitor.md)可以显示当前网速、CPU及内存利用率，支持嵌入到任务栏显示，支持更换皮肤、历史流量统计等功能。
+- [Translucent tb](all/Translucent%20tb.md)任务栏选择性透明，微软商店有
+- [trid](all/trid.md)文件类型识别工具
 - [wallpaper_engine](all/wallpaper_engine.md)
 - [Win10DigitalActivation](all/Win10DigitalActivation.md)
-- [Windhawk](all/Windhawk.md)
-- [windows file recovery （GUI）](all/windows%20file%20recovery%20%EF%BC%88GUI%EF%BC%89.md)
-- [Windows Style Builder](all/Windows%20Style%20Builder.md)
+- [Windhawk](all/Windhawk.md)windows第三方增强插件市场
+- [windows file recovery （GUI）](all/windows%20file%20recovery%20%EF%BC%88GUI%EF%BC%89.md)文件恢复，store有界面版
+- [Windows Style Builder](all/Windows%20Style%20Builder.md)系统主题设计
 - [图吧工具箱](all/%E5%9B%BE%E5%90%A7%E5%B7%A5%E5%85%B7%E7%AE%B1.md)
 - [微软常用运行库合集](all/%E5%BE%AE%E8%BD%AF%E5%B8%B8%E7%94%A8%E8%BF%90%E8%A1%8C%E5%BA%93%E5%90%88%E9%9B%86.md)
 - [蓝屏代码查询器](all/%E8%93%9D%E5%B1%8F%E4%BB%A3%E7%A0%81%E6%9F%A5%E8%AF%A2%E5%99%A8.md)
@@ -73,19 +105,19 @@
 - [AlphaROM](all/AlphaROM.md)
 - [Cheat Engine](all/Cheat%20Engine.md)
 - [DAEMON Tools Lite](all/DAEMON%20Tools%20Lite.md)
-- [DevToys](all/DevToys.md)
-- [File Converter](all/File%20Converter.md)
-- [Md5Checker](all/Md5Checker.md)
+- [DevToys](all/DevToys.md)开发者的瑞士军刀
+- [File Converter](all/File%20Converter.md)文件转换，无ui界面
+- [Md5Checker](all/Md5Checker.md)md5码检测
 - [Microsoft Visual Studio](all/Microsoft%20Visual%20Studio.md)
 - [Office Tool plus](all/Office%20Tool%20plus.md)
 - [Power Automate](all/Power%20Automate.md)
-- [power shell](all/power%20shell.md)
+- [power shell](all/power%20shell.md)命令行
 - [sd-webui-aki](all/sd-webui-aki.md)
 - [vc6](all/vc6.md)
 - [visual studio code](all/visual%20studio%20code.md)
-- [VMware](all/VMware.md)
+- [VMware](all/VMware.md)虚拟机
 - [windows terminal](all/windows%20terminal.md)
-- [winhex](all/winhex.md)
+- [winhex](all/winhex.md)16进制文件及硬盘处理
 
 ## 多媒体软件（13）
 
@@ -96,26 +128,26 @@
 - [Aegisub](all/Aegisub.md)
 - [bilibili](all/bilibili.md)
 - [CloudMusic](all/CloudMusic.md)
-- [Final2x](all/Final2x.md)
-- [fluentcast](all/fluentcast.md)
+- [Final2x](all/Final2x.md)图片放大工具
+- [fluentcast](all/fluentcast.md)提供多语言音频
 - [obs-studio](all/obs-studio.md)
-- [PixPin](all/PixPin.md)
+- [PixPin](all/PixPin.md)截图、贴图
 - [PotPlayer](all/PotPlayer.md)
 - [格式工厂](all/%E6%A0%BC%E5%BC%8F%E5%B7%A5%E5%8E%82.md)
 
 ## 图形与设计软件（4）
 
 - [Adobe Photoshop](all/Adobe%20Photoshop.md)
-- [adobe photoshop express](all/adobe%20photoshop%20express.md)
+- [adobe photoshop express](all/adobe%20photoshop%20express.md)小PS
 - [blender](all/blender.md)
-- [Greenfish Icon Editor Pro](all/Greenfish%20Icon%20Editor%20Pro.md)
+- [Greenfish Icon Editor Pro](all/Greenfish%20Icon%20Editor%20Pro.md)图标制作
 
 ## 通信与协作软件（13）
 
 - [fastgithub](all/fastgithub.md)
-- [iMazing](all/iMazing.md)
-- [iTunes](all/iTunes.md)
-- [PicGo](all/PicGo.md)
+- [iMazing](all/iMazing.md)非苹果公司开发的苹果设备管理工具
+- [iTunes](all/iTunes.md)苹果公司开发的一款官方软件，主要用于管理苹果设备（如 iPhone、iPad 和 iPod 等）以及相关的数字媒体内容，例如音乐、视频、播客和应用程序
+- [PicGo](all/PicGo.md)一个用于快速上传图片并获取图片 URL 链接的工具
 - [QQ](all/QQ.md)
 - [Steam++](all/Steam%2B%2B.md)
 - [steamcommunity 302](all/steamcommunity%20302.md)
@@ -129,15 +161,15 @@
 ## 教育与学习软件（4）
 
 - [GeoGebra](all/GeoGebra.md)
-- [sketchpad](all/sketchpad.md)
+- [sketchpad](all/sketchpad.md)几何画板？
 - [希沃白板](all/%E5%B8%8C%E6%B2%83%E7%99%BD%E6%9D%BF.md)
 - [慧道](all/%E6%85%A7%E9%81%93.md)
 
 ## 娱乐软件（3）
 
 - [LunaTranslator](all/LunaTranslator.md)
-- [Magpie](all/Magpie.md)
-- [SoNovel](all/SoNovel.md)
+- [Magpie](all/Magpie.md)轻量级的窗口缩放工具，可使gal支持全屏，优化画面
+- [SoNovel](all/SoNovel.md)小说搜索
 
 ## 待查（原表遗留清单）
 
