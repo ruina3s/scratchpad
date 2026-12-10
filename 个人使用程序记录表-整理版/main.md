@@ -8,7 +8,7 @@
 
 > 本文将对该内容表进行个人性的排序及修正
 >
-> 目前以新装机安装系统后安装必要和使用中要安装的软件和设置进行排序（以后可能会修改）
+> 目前模拟新装机安装系统后（Windows）安装必要和使用中要安装的软件和设置进行排序（以后可能会修改）
 
 
 
@@ -17,6 +17,57 @@
 以下为整理后内容
 
 ---
+
+## Windows基础设置
+
+
+
+
+
+## 必备软件程序
+
++ ###  解压缩
+
+需要完善个人使用需要的功能，将从游览器下载需要的安装包，个别安装包为压缩包格式需要解压缩，这里有几种选择
+
+| 软件名                  | 说明 |
+| --------- | ------------------- |
+| [7-Zip](all/7-Zip.md)   | 相较其他解压软件，便利、简洁 |
+| [WinRAR](all/WinRAR.md) | 老牌解压软件，但经常发现漏洞。顺带一提其实Windows也可解压zip格式 |
+| **bandizip** | 韩国公司制作的压缩工具（我个人不喜欢） |
+
+> 如果有需要修复rar及zip格式的压缩包的话，可以选择使用WinRAR
+
++ ### 下载器
+
+游览器从一些官网上下载程序速度没有限制，但从一些受限或没有加速情况的网站下载时便会很慢，可以考虑使用一些下载器
+
+| 软件名                                                       | 说明                                                         |
+| ------------------------------------------------------------ | ------------------------------------------------------------ |
+| [Internet Download Manager](all/Internet%20Download%20Manager.md) | 即IDM，支持最多32线程下载，对多个游览器的支持较好，不过近年挑战者众多 |
+| [qBittorrent](all/qBittorrent.md)                            | 比特彗星，针对磁力链接及torrent的下载器                      |
+| [迅雷](all/%E8%BF%85%E9%9B%B7.md)                            | 与比特彗星相同，但我个人仅在链接“死掉”的情况下尝试使用       |
+
+> 网盘也用于下载，但并不是必需的下载器
+
+## 工作和日常可能会用的
+
++ ### 基础办公
+
+[Microsoft Office](all/Microsoft%20Office.md)全套基本涵盖了基础到进阶的办公会使用的功能，所以肯定要装。而只写文本的情况下，对于Windows而言最基础最经典的肯定就是**notepad**（记事本）了，在书写本文的现在。但是我个人也有一些替代
+
+| 软件名                      | 说明           |
+| --------------------------- | -------------- |
+| [Notepads](all/Notepads.md) | 记事本的增强型 |
+| [Typora](all/Typora.md)     | 用来写md文件   |
+
+
+
+## 娱乐向程序
+
+
+
+
 
 
 
@@ -38,34 +89,28 @@
 
 ## 办公与生产力软件（29）
 
-- [7-Zip](all/7-Zip.md)
 - [btsou](all/btsou.md)
 - [Duplicates Cleaner](all/Duplicates%20Cleaner.md)文件去重
 - [EcoPaste](all/EcoPaste.md)跨平台的剪贴板管理工具
 - [epubbuilder](all/epubbuilder.md)
 - [Everything](all/Everything.md)
-- [Internet Download Manager](all/Internet%20Download%20Manager.md)
 - [linkandroid](all/linkandroid.md)链接多个安卓、录屏等
 - [LocalSend](all/LocalSend.md)文件传输
 - [MarkText](all/MarkText.md)替代Typora
 - [Matlab](all/Matlab.md)
-- [Microsoft Office](all/Microsoft%20Office.md)
 - [Microsoft To Do](all/Microsoft%20To%20Do.md)
 - [MixTeX](all/MixTeX.md)
 - [Moeli 阅读](all/Moeli%20%E9%98%85%E8%AF%BB.md)
 - [PDFgear](all/PDFgear.md)免费的PDF软件
-- [qBittorrent](all/qBittorrent.md)
 - [quicklook](all/quicklook.md)
 - [Sigil](all/Sigil.md)
 - [TXT杀手最终版本](all/TXT%E6%9D%80%E6%89%8B%E6%9C%80%E7%BB%88%E7%89%88%E6%9C%AC.md)
-- [Typora](all/Typora.md)
-- [WinRAR](all/WinRAR.md)
+- 
 - [城通网盘](all/%E5%9F%8E%E9%80%9A%E7%BD%91%E7%9B%98.md)
 - [夸克网盘](all/%E5%A4%B8%E5%85%8B%E7%BD%91%E7%9B%98.md)
 - [好用便签](all/%E5%A5%BD%E7%94%A8%E4%BE%BF%E7%AD%BE.md)
 - [摸鱼（loaf）](all/%E6%91%B8%E9%B1%BC%EF%BC%88loaf%EF%BC%89.md)
 - [百度云盘](all/%E7%99%BE%E5%BA%A6%E4%BA%91%E7%9B%98.md)
-- [迅雷](all/%E8%BF%85%E9%9B%B7.md)
 - [阿里云盘](all/%E9%98%BF%E9%87%8C%E4%BA%91%E7%9B%98.md)
 
 ## 安全与系统工具（29）
