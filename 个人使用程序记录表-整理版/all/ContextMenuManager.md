@@ -13,6 +13,6 @@ draft: true
 - **主分类**：安全与系统工具
 - **平台**：Windows
 - **官网或下载地址**：https://github.com/BluePointLilac/ContextMenuManager
-- **说明**：邮件管理
+- **说明**：右键管理
 
 > AI生成
