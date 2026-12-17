@@ -1,20 +1,10 @@
 # 个人使用程序记录表
 
-> - 
-
-
-
 > 本文将对该内容表进行个人性的排序及修正
 >
 > 目前模拟新装机安装系统后（Windows）安装必要和使用中要安装的软件和设置进行排序（以后可能会修改）
 
 
-
-
-
-以下为整理后内容
-
----
 
 ## Windows基础设置
 
@@ -34,6 +24,8 @@
 
 > 如果有需要修复rar及zip格式的压缩包的话，可以选择使用WinRAR
 
+
+
 ### ~ 下载器
 
 游览器从一些官网上下载程序速度没有限制，但从一些受限或没有加速情况的网站下载时便会很慢，可以考虑使用一些下载器
@@ -46,9 +38,13 @@
 
 > 网盘也用于下载，但并不是必需的下载器
 
+
+
 ## 功能补强
 
 > 补充系统本不具备的能力
+
+
 
 ### ~ 网络增强
 
@@ -60,9 +56,9 @@
 
 然后一众不可说如[迷雾通](all/%E8%BF%B7%E9%9B%BE%E9%80%9A.md)
 
+[向日葵sunlogin](all/%E5%90%91%E6%97%A5%E8%91%B5sunlogin.md) 共享桌面
 
 
-[向日葵sunlogin](all/%E5%90%91%E6%97%A5%E8%91%B5sunlogin.md)
 
 ### ~ 网盘云服务
 
@@ -243,23 +239,19 @@
 
 ### ~ 系统方面
 
-[微软常用运行库合集](all/%E5%BE%AE%E8%BD%AF%E5%B8%B8%E7%94%A8%E8%BF%90%E8%A1%8C%E5%BA%93%E5%90%88%E9%9B%86.md)
+| 软件名                                                  | 说明                                                         |
+| ------------------------------------------------------- | ------------------------------------------------------------ |
+| [Win10DigitalActivation](all/Win10DigitalActivation.md) | 激活                                                         |
+| [AII in one Runtimes](all/AII%20in%20one%20Runtimes.md) | 系统运行环境                                                 |
+| [Dism++](all/Dism%2B%2B.md)                             | 系统清理用                                                   |
+| [PowerToys](all/PowerToys.md)                           | 微软自己做的功能补充合集，有差不多30种功能                   |
+| [Power Automate](all/Power%20Automate.md)               | 可以自己制作自动化流程的工具，有对应的云端，个人在云端有自动发给邮箱的流程 |
+| [VMware](all/VMware.md)                                 | 虚拟机，个人感觉沙盒更能满足我的需求                         |
+| [NTLite](all/NTLite.md)                                 | 简化系统组件，用于更新和编辑 Windows 映像和部署的本地控件（用过但不熟练，且还有付费内容没使用过） |
 
-[Win10DigitalActivation](all/Win10DigitalActivation.md)
+[微软常用运行库合集](all/%E5%BE%AE%E8%BD%AF%E5%B8%B8%E7%94%A8%E8%BF%90%E8%A1%8C%E5%BA%93%E5%90%88%E9%9B%86.md)是个人想要实现的运行库的合集安装包，其实也是官方包的集合
 
-[AII in one Runtimes](all/AII%20in%20one%20Runtimes.md)系统运行环境
-
-[Windhawk](all/Windhawk.md)windows第三方增强插件市场
-
-[Dism++](all/Dism%2B%2B.md)
-
-[PowerToys](all/PowerToys.md)
-
-[Power Automate](all/Power%20Automate.md)
-
-[VMware](all/VMware.md)虚拟机
-
-[NTLite](all/NTLite.md)简化系统组件，用于更新和编辑 Windows 映像和部署的本地控件
+[Windhawk](all/Windhawk.md) windows第三方增强插件市场（）
 
 
 
@@ -337,7 +329,5 @@
 >
 > 附属文件：`fu\` 目录（对应详情页内附有存放位置链接）
 
----
 
-以上为整理后内容
 
