@@ -6,7 +6,7 @@
 
 
 
-## Windows基础设置
+# Windows部分
 
 
 
@@ -318,6 +318,20 @@
 - [ ] VSET
 - [ ] ChromeGo
 - [ ] xdown
+
+
+
+# Android部分
+
+
+
+# IOS部分
+
+
+
+
+
+
 
 
 
